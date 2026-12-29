@@ -1,6 +1,6 @@
 {
   "name": "threadscanner-mcp-runner",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "description": "Container and stdio launcher for @threadscanner/mcp — local-first email phishing, BEC, YARA-X, and prompt-injection containment MCP server.",
@@ -21,6 +21,6 @@
     "start": "node ./index.mjs"
   },
   "dependencies": {
-    "@threadscanner/mcp": "1.0.1"
+    "@threadscanner/mcp": "1.0.2"
   }
 }

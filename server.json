@@ -3,7 +3,7 @@
   "name": "ai.threadscanner/mcp",
   "title": "ThreadScanner — Email Threat Scanner & Guarded Mailbox",
   "description": "Local-first email phishing, BEC, YARA-X attachment, and prompt-injection screening for AI agents.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://threadscanner.ai/mcp",
   "repository": {
     "url": "https://github.com/ThreadScanner/mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@threadscanner/mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       }
