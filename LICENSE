@@ -1,0 +1,15 @@
+ThreadScanner Proprietary Software License
+Copyright (c) 2026 Artificially Employed LLC (doing business as ThreadScanner)
+30 N Gould St Ste N, Sheridan, WY 82801, USA. All rights reserved.
+
+Use, installation, and execution of @threadscanner/mcp are governed by the
+ThreadScanner Terms of Service: https://threadscanner.ai/terms.html
+
+Free tier includes up to 10 local on-device scans per day for evaluation.
+A paid licence ($50/year per seat at https://threadscanner.ai/#pricing)
+unlocks unlimited scans, live domain intelligence, scan_outbound, Guarded
+Mailbox tools, and the companion Chrome extension.
+
+Redistribution, reverse engineering, or relicensing of the proprietary
+detection engine without written permission from Artificially Employed LLC
+is prohibited.
