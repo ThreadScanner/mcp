@@ -1,6 +1,7 @@
 # @threadscanner/mcp — Email Threat Scanner & Guarded Mailbox for AI Agents
 
 [![npm version](https://img.shields.io/npm/v/%40threadscanner%2Fmcp.svg)](https://www.npmjs.com/package/@threadscanner/mcp)
+[![ThreadScanner MCP server](https://glama.ai/mcp/servers/ThreadScanner/mcp/badges/score.svg)](https://glama.ai/mcp/servers/ThreadScanner/mcp)
 
 **ThreadScanner MCP** (`@threadscanner/mcp`) is a local-first email security and indirect prompt-injection containment server for **Claude Desktop, Claude Code, Cursor, Windsurf, Gemini CLI, Google Antigravity, and remote Streamable HTTP agents**.
 
@@ -10,6 +11,7 @@ It screens untrusted inbound emails, RFC 5322 authentication headers (`SPF`, `DK
 - **MCP Documentation:** https://threadscanner.ai/mcp
 - **Companion Chrome Extension (Gmail):** [Chrome Web Store](https://chromewebstore.google.com/detail/lhlidcfbbhmgenefglcoedbdnbpbmlfi)
 - **npm Package:** https://www.npmjs.com/package/@threadscanner/mcp
+- **Glama Registry & Online Inspector:** https://glama.ai/mcp/servers/ThreadScanner/mcp
 - **Full Setup & User Guide:** https://threadscanner.ai/guide.html
 - **Support & Billing:** https://threadscanner.ai/support
 - **Contact:** sales@threadscanner.ai
@@ -157,6 +159,15 @@ TS_MCP_HTTP_ALLOWED_HOSTS="mcp.example.com" \
 TS_MCP_PUBLIC_URL="https://mcp.example.com" \
 npx @threadscanner/mcp@1 http
 ```
+
+---
+
+## Inspect Online on Glama
+
+You can inspect `@threadscanner/mcp` on the [Glama MCP Server Registry](https://glama.ai/mcp/servers/ThreadScanner/mcp) before installing locally:
+
+- Browse all exposed MCP tool schemas (`scan_message`, `scan_email`, `scan_url`, `scan_attachment`, `scan_outbound`, Guarded Mailbox tools, and `license_status`) and review its automated safety and quality score
+- Test the server interactively online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
