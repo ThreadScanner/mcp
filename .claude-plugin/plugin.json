@@ -1,0 +1,22 @@
+{
+  "name": "threadscanner",
+  "displayName": "ThreadScanner — Email & Prompt-Injection Security",
+  "version": "1.0.2",
+  "description": "Local-first email phishing, BEC, link, YARA-X attachment, and indirect prompt-injection security gateway for AI agents.",
+  "author": {
+    "name": "ThreadScanner",
+    "email": "sales@threadscanner.ai",
+    "url": "https://threadscanner.ai"
+  },
+  "homepage": "https://threadscanner.ai/mcp",
+  "repository": "https://github.com/ThreadScanner/mcp",
+  "keywords": [
+    "security",
+    "email",
+    "phishing",
+    "prompt-injection",
+    "bec",
+    "yara",
+    "mcp"
+  ]
+}
