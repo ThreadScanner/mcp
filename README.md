@@ -2,6 +2,8 @@
 
 [![npm version](https://img.shields.io/npm/v/%40threadscanner%2Fmcp.svg)](https://www.npmjs.com/package/@threadscanner/mcp)
 [![ThreadScanner MCP server](https://glama.ai/mcp/servers/ThreadScanner/mcp/badges/score.svg)](https://glama.ai/mcp/servers/ThreadScanner/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-threadscanner-mcp-ce65a6c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-threadscanner-mcp-ce65a6c3)
+
 
 **ThreadScanner MCP** (`@threadscanner/mcp`) is a local-first email security and indirect prompt-injection containment server for **Claude Desktop, Claude Code, Cursor, Windsurf, Gemini CLI, Google Antigravity, and remote Streamable HTTP agents**.
 
